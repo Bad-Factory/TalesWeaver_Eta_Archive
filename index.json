@@ -1,11 +1,11 @@
 {
-  "lastUpdate": "2026-12-26 08:14:11",
-  "collectDate": "2026-12-26",
-  "latestPath": "archives/2026-12-26.json",
-  "sha256": "06b1597f0ea8bb696f5fa806c22db1e7fa299bb044a5626b817c8b058ed40a87",
+  "lastUpdate": "2026-12-27 08:14:26",
+  "collectDate": "2026-12-27",
+  "latestPath": "archives/2026-12-27.json",
+  "sha256": "f2017d1ac3c1e66cd34dd64e548017a3f0c505b0895f28a25e94349731f14358",
   "serverCounts": {
-    "하이아칸": 6963,
-    "네냐플": 1568
+    "하이아칸": 6951,
+    "네냐플": 1569
   },
-  "updatedAt": "2026-12-26T16:53:53.114+09:00"
+  "updatedAt": "2026-12-27T13:08:01.849+09:00"
 }
